@@ -1,50 +1,70 @@
 # End-to-End Retail EDW, BI & Machine Learning Pipeline
 
-Welcome to the Retail Data Warehouse and Predictive Analytics repository! 🚀  
-This project demonstrates a comprehensive, full-stack data solution. It begins with engineering a robust SQL data warehouse following industry best practices, and extends into building Power BI executive dashboards and deploying Python-based Machine Learning models for predictive analytics.
+Welcome to my Data Science and Predictive Analytics portfolio project! 🚀  
+This repository demonstrates a full-stack approach to the data science lifecycle. While the ultimate goal is deploying a Python-based Machine Learning model to predict customer churn, this project proves I can build the necessary infrastructure from the ground up. It starts by engineering a robust SQL Server Data Warehouse to ensure the ML algorithms are powered by clean, validated business data, bridging the gap between raw CSVs and predictive business value.
 
 ---
 ## 🏗️ Data Architecture
 
-The data architecture for this project follows the modern Medallion Architecture with **Bronze**, **Silver**, and **Gold** layers:
+The data architecture implements the Medallion Architecture with **Bronze**, **Silver**, and **Gold** layers:
 ![Data Architecture](docs/data_architecture.png)
 
-1. **Bronze Layer**: Stores raw data as-is from the source systems. Data is ingested from ERP and CRM CSV Files into a SQL Server Database.
-2. **Silver Layer**: This layer includes data cleansing, standardization, and normalization processes to prepare data for analysis.
-3. **Gold Layer**: Houses business-ready data modeled into a star schema required for reporting and analytics.
-4. **Analytics Layer**: Power BI connects directly to the Gold layer for dashboarding, while Python extracts modeled data for predictive algorithms.
+1. **Bronze Layer**: Ingests and stores raw CSV data directly from ERP and CRM source systems.
+2. **Silver Layer**: Cleanses, filters, and standardizes the raw data to ensure quality and consistency.
+3. **Gold Layer**: Transforms the cleansed data into a business-ready Star Schema optimized for reporting and analytics.
+4. **Analytics Layer**: Connects Power BI directly to the Gold schema for dashboarding, and uses Python to extract features for predictive modeling.
 
 ---
 ## 📖 Project Overview
 
-1. **Data Engineering**: Designing a Modern Data Warehouse Using Medallion Architecture.
-2. **ETL Pipelines**: Extracting, transforming, and loading data from source systems.
-3. **Data Modeling**: Developing fact and dimension tables optimized for analytical queries.
-4. **Business Intelligence**: Developing interactive Power BI dashboards utilizing custom DAX measures.
-5. **Machine Learning**: Conducting Exploratory Data Analysis (EDA) and training Random Forest classification models.
+1. **Data Engineering**: Constructing a scalable warehouse using the Medallion framework.
+2. **ETL Pipelines**: Engineering the extraction, transformation, and loading of retail data.
+3. **Data Modeling**: Designing intuitive fact and dimension tables.
+4. **Business Intelligence**: Authoring custom DAX measures and building interactive Power BI dashboards.
+5. **Machine Learning**: Performing Exploratory Data Analysis (EDA) and training robust classification models (Random Forest, XGBoost) to predict churn.
 
 ---
 ## 🛠️ Tools & Technologies
 
-- **Data Engineering:** SQL Server, SQL Server Management Studio (SSMS)
+- **Data Science:** Python, Jupyter Notebook, Pandas, NumPy, Scikit-Learn
+- **Data Engineering:** SQL Server Express, SQL Server Management Studio (SSMS)
 - **Business Intelligence:** Power BI, DAX
-- **Data Science:** Python, Jupyter Notebook, Pandas, Scikit-Learn
-- **Project Management & Version Control:** Git, GitHub, Notion, Draw.io
+- **Project Management:** Git, GitHub, Notion, Draw.io
 
 ---
 ## 🚀 Project Requirements
 
-### 1. Building the Data Warehouse (Data Engineering)
-Develop a modern data warehouse using SQL Server to consolidate sales data, enabling analytical reporting and informed decision-making.
-- **Data Sources**: Import data from two source systems (ERP and CRM).
-- **Data Quality**: Cleanse and resolve data quality issues prior to analysis.
-- **Integration**: Combine both sources into a single, user-friendly Star Schema.
+### 1. Building the Data Foundation (Data Engineering)
 
-### 2. BI: Analytics & Reporting
-Develop analytics to deliver detailed insights into Customer Behavior, Product Performance, and Sales Trends through interactive Power BI executive dashboards.
+#### Objective
+Architect a SQL Server data warehouse to consolidate siloed sales data, establishing a clean, single source of truth for downstream modeling.
 
+#### Specifications
+- **Data Sources**: Ingest raw CRM and ERP data via bulk loading.
+- **Data Quality**: Apply data cleansing rules to handle nulls, schema mismatches, and format errors.
+- **Integration**: Integrate the disparate sources into a unified Star Schema model.
+- **Documentation**: Maintain a data catalog and architecture flow for business stakeholders.
+
+---
+### 2. Business Intelligence (Analytics & Reporting)
+
+#### Objective
+Transform the Star Schema into visual, actionable intelligence tracking customer behavior and sales trends.
+
+#### Specifications
+- **Executive Dashboard**: Create a multi-page Power BI report connecting directly to the SQL Gold layer.
+- **KPI Tracking**: Formulate custom DAX measures to track rolling revenue, active user counts, and average order value.
+
+---
 ### 3. Predictive Analytics (Machine Learning)
-Process Gold layer data in Python to build a classification model predicting customer retention, including hyperparameter tuning to optimize model accuracy.
+
+#### Objective
+Leverage the Gold layer data to train a classification model that predicts customer churn and identifies key retention drivers.
+
+#### Specifications
+- **Data Processing**: Utilize Pandas for comprehensive exploratory data analysis (EDA) and feature engineering.
+- **Model Training**: Build and evaluate classification pipelines using Scikit-Learn (Random Forest Classifier, XGBoost).
+- **Optimization**: Perform hyperparameter tuning to maximize model accuracy and extract actionable feature importance metrics.
 
 ---
 ## 📂 Repository Structure
@@ -62,12 +82,13 @@ enterprise-retail-pipeline/
 ├── tests/                              # Test scripts and quality files
 └── README.md                           # Project overview and instructions
 
-##🛡️ License
+---
+🛡️ License
 This project is licensed under the MIT License.
 
-##🌟 About Me
+🌟 About Me
 Ankit Kumar Mishra
 
-Data professional with an Executive Post Graduate Certification in Data Science & AI (IIT Roorkee), specializing in SQL engineering, Business Intelligence, and Predictive Machine Learning.
+Data professional based in Varanasi, holding an M.Sc. in Statistics and Computing (BHU) alongside an Executive Post Graduate Certification in Data Science & AI (IIT Roorkee). I specialize in Predictive Machine Learning, Exploratory Data Analysis, and SQL Data Engineering.
 
 LinkedIn: [Insert Link]
