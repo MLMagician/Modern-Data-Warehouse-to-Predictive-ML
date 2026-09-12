@@ -83,10 +83,10 @@ enterprise-retail-pipeline/
 └── README.md                           # Project overview and instructions
 
 ---
-🛡️ License
+## 🛡️ License
 This project is licensed under the MIT License.
 
-🌟 About Me
+## 🌟 About Me
 Ankit Kumar Mishra
 
 Data professional based in Varanasi, holding an M.Sc. in Statistics and Computing (BHU) alongside an Executive Post Graduate Certification in Data Science & AI (IIT Roorkee). I specialize in Predictive Machine Learning, Exploratory Data Analysis, and SQL Data Engineering.
