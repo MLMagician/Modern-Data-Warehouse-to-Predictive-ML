@@ -81,7 +81,7 @@ enterprise-retail-pipeline/
 ├── notebooks/                          # Jupyter Notebooks for Python EDA and ML models
 ├── tests/                              # Test scripts and quality files
 └── README.md                           # Project overview and instructions
-
+```
 ---
 ## 🛡️ License
 This project is licensed under the MIT License.
