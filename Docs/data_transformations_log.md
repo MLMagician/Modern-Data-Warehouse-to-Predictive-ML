@@ -44,4 +44,4 @@ This document outlines the business rules and data standardization logic applied
 * **Standardization:** Normalized abbreviated and inconsistent country codes (`cntry`) to full geographic names (e.g., 'DE' -> 'Germany', 'US'/'USA' -> 'United States', blanks/NULLs -> 'n/a').
 
 #### `silver.erp_px_cat_g1v2`
-* **Direct Load:** Data was structurally sound; loaded directly from Bronze with no additional transformations.
+* **Direct Load:** Data was structurally sound, loaded directly from Bronze with no additional transformations.
