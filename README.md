@@ -71,7 +71,7 @@ Leverage the Gold layer data to train a classification model that predicts custo
 ```text
 enterprise-retail-pipeline/
 │
-├── data_sets/                          # Raw datasets (ERP and CRM data)
+├── datasets/                          # Raw datasets (ERP and CRM data)
 ├── docs/                               # Architecture diagrams and Data Catalog
 ├── scripts/                            # SQL scripts for ETL and transformations
 │   ├── bronze/                         
