@@ -69,7 +69,7 @@ Leverage the Gold layer data to train a classification model that predicts custo
 ---
 ## 📂 Repository Structure
 ```text
-enterprise-retail-pipeline/
+Modern-Data-Warehouse-to-Predictive-ML/
 │
 ├── datasets/                          # Raw datasets (ERP and CRM data)
 ├── docs/                               # Architecture diagrams and Data Catalog
